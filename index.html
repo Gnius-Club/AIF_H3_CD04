@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciudadanía Digital 4: Oxígeno</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <header>
+        <h1><span class="book-icon">🧑‍💻</span> <strong>Ciudadanía Digital Misión 4:Oxígeno</strong></h1>
+        <div class="header-widgets">
+            <div class="timer-container">
+                <span id="timer">⏱️ 00:00</span>
+                <button id="startStop">Start</button>
+                <button id="reset">Reset</button>
+            </div>
+            <div class="theme-toggle">
+                <i class="fas fa-sun"></i>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle-input">
+                    <span class="slider round"></span>
+                </label>
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="activity-list">
+            <h2>Actividades</h2>
+            <ul>
+                <li><a href="#activity-0">👁️</a></li>
+                <li><a href="#activity-1">1</a></li>
+                <li><a href="#activity-2">2</a></li>
+                <li><a href="#activity-3">3</a></li>
+                <li><a href="#activity-4">4</a></li>
+            </ul>
+
+            <div class="sidebar-info">
+                <p>💡 Cada actividad está cuidadosamente diseñada para involucrar a los estudiantes.</p>
+                <p>⏱️ Se proporcionan estimaciones de tiempo para cada actividad para ayudarle a mantener el rumbo.</p>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+
+            <button id="toggle-dialogues">Mostrar todos los diálogos</button>
+
+            <!-- SECCIÓN "DE UN VISTAZO" (ANTES ACTIVITY-0) -->
+            <div class="activity-card" id="activity-0">
+                <h2><span class="book-icon">📝</span> De un Vistazo: Sesión Gnius</h2>
+                <p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para el facilitador.</p>
+                <div class="overview-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+                                <th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Objetivos:</strong>
+                                    <ul>
+                                        <li>Diseñar y mantener una presencia digital coherente, estratégica y alineada a sus metas personales y profesionales, reconociendo el impacto de su huella pública total.</li>
+                                        <li>Realizar una auditoría integral de la huella digital pública.</li>
+                                        <li>Asegurar la coherencia de identidad entre redes personales, profesionales y portafolios.</li>
+                                    </ul>
+                                    <strong>Secuencia de Clase:</strong>
+                                    <ul>
+                                        <li><strong class="tactic-highlight">Recuerdo Relámpago</strong></li>
+                                        <li><strong class="tactic-highlight">Conexión Ada</strong></li>
+                                        <li><strong class="tactic-highlight">Challenge Express</strong></li>
+                                        <li><strong class="tactic-highlight">Ticket de Salida/Tweet de Aprendizaje</strong></li>
+                                    </ul>
+                                    <strong>Entregable Clave:</strong>
+                                    <ul>
+                                        <li>Diseño de un "Protocolo Oxígeno": una mini-guía o decálogo con 5 acciones clave para la auditoría y mantenimiento de la reputación digital.</li>
+                                        <li>"Tweet de Aprendizaje" individual con una filosofía personal sobre la gestión de la presencia digital.</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <strong>Materiales Específicos:</strong>
+                                    <ul>
+                                        <li>Proyector o pantalla interactiva.</li>
+                                        <li>Conexión a internet estable.</li>
+                                        <li>Chat de "Ada" activo y funcionando.</li>
+                                        <li>Presentación de diapositivas.</li>
+                                    </ul>
+                                    <strong>Preparación Previa para ESTA Sesión:</strong>
+                                    <ol>
+                                        <li><strong>Revisión de Misión (Interna):</strong>
+                                            <ul>
+                                                <li>Verificar conexión a internet.</li>
+                                                <li>Asegurar disponibilidad y carga de los dispositivos físicos (ej. tabletas, ordenadores).</li>
+                                                <li>Tener la presentación de diapositivas lista y en orden.</li>
+                                                <li>Probar el chat "Ada" para asegurar su operatividad.</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>Familiarización:</strong> Revisar el flujo de la sesión, los diálogos sugeridos y los tiempos de cada actividad.</li>
+                                    </ol>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- FIN DE LA SECCIÓN "DE UN VISTAZO" -->
+
+            <div class="activity-card" id="activity-1">
+                <h2>⚡ Actividad 1: Recuerdo Relámpago ⏰ 5 minutos</h2>
+                <p>Activar el pensamiento estratégico sobre los componentes de una campaña de activismo digital.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Recuerdo Relámpago ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 2. Recuerdo Relámpago: ¿Cuál sobra?</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Vamos a empezar con una prueba de enfoque estratégico. En pantalla tienen cuatro componentes de una campaña de activismo digital. Tres son pilares de una estrategia sólida, uno es una métrica de vanidad, a menudo irrelevante. Los componentes son:1. Objetivo Medible, 2. Hashtag Potente, 3. Número de Likes, 4. Ataque Transmedia.¿Cuál sobra para medir el impacto real y por qué?”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Recuerdo Relámpago ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 3. Conexión con la nueva misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Exacto, el número de likes es irrelevante si no se traduce en acción. La misión pasada fue sobre proyectar una voz para una causa. Hoy, volvemos a casa. Aplicaremos esa misma mentalidad estratégica para diseñar y auditar nuestra propia presencia digital. Porque antes de cambiar el mundo, debemos asegurarnos de que la imagen que el mundo ve de nosotros es la que hemos diseñado intencionalmente."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-2">
+                <h2>⚡ Actividad 2: Conexión Ada ⏰ 20 minutos</h2>
+                <p>Fomentar una interacción autónoma y reflexiva con la plataforma, siguiendo el protocolo de comunicación.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Conexión Ada ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 4. Conexión Ada: Misión Oxígeno.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Conéctense. Inicien la interacción saludando a Ada. Cuando les soliciten qué misión van a desbloquear, la clave es:Misión Oxígeno. 🌬️ Ada los convertirá en auditores de su propia huella digital. Los guiará para que mapeen todos sus puntos de contacto digitales y analicen su coherencia. Es un ejercicio de autoconciencia radical”.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Conexión Ada ⏰ 19 minutos</h3>
+                            <p>Revisar diapositiva 5. Temporizador 20 min.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-3">
+                <h2>⚡ Actividad 3: Challenge Express ⏰ 10 minutos</h2>
+                <p>Presentar el reto de diseñar una herramienta estratégica para la gestión de la reputación digital.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Challenge Express ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 6. Challenge Express: El Taller del Estratega Digital - Creando el 'Protocolo Oxígeno'.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“La mayoría de la gente gestiona su huella digital solo cuando hay una crisis. Eso es reactivo, no estratégico. Los líderes operan con sistemas. Hoy, ustedes no van a analizar un caso. Van a construir el sistema. <br><br> Su misión como consultores de reputación digital: diseñar y prototipar el 'Protocolo Oxígeno', una mini-guía o decálogo con las 5 acciones clave que cualquier joven profesional debería realizar periódicamente para auditar y mantener una presencia digital coherente y poderosa. Van a crear la herramienta que otros desearían tener”.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Challenge Express ⏰ 5 minutos</h3>
+                            <p>Revisar diapositiva 7. Acción: Diseño del Decálogo 'Protocolo Oxígeno'.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“En sus equipos, tienen 5 minutos para diseñar su decálogo. No quiero consejos vagos como 'sé profesional'. Quiero 5 acciones concretas y ejecutables. Piensen en un checklist que alguien pueda seguir cada 6 meses. Aquí tienen algunas áreas para inspirarlos:<br><br>
+                                <ul>
+                                    <li>Auditoría de Visibilidad: ¿Qué acción propondrían para que una persona sepa qué ve el público de ella? (Ej: 'Acción 1: Realiza una búsqueda egocéntrica en modo incógnito con tu nombre completo y apodos').</li>
+                                    <li>Coherencia de marca: ¿Cómo se aseguran de que LinkedIn, Instagram y otras redes cuenten la misma historia de marca? (Ej: 'Acción 2: Audita que tu foto de perfil y tu biografía de 2 líneas sean consistentes en todas tus plataformas profesionales').</li> 
+                                    <li>Gestión de etiquetas: ¿Cómo controlan lo que otros publican sobre ustedes? (Ej: 'Acción 3: Revisa y aprueba o elimina las etiquetas en fotos de todas tus redes sociales mensualmente').</li> 
+                                    <li>Análisis de Tono: ¿Cómo evalúan si su lenguaje es coherente?</li> 
+                                    <li>Privacidad Estratégica: ¿Qué configuración de privacidad es clave revisar?</li>
+                                </ul> 
+                                 Definan sus 5 acciones más críticas y redáctenlas de forma clara y directa.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Challenge Express ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 8. Acción: El Pitch de la Herramienta.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Ahora, cada equipo presentará su 'Protocolo Oxígeno'. Tienen 90 segundos. No solo lean las 5 acciones. Véndanme su framework. ¿Por qué estas 5 acciones y no otras? ¿Qué problema fundamental resuelve su guía? ¿Por qué su protocolo es la herramienta más efectiva para que un joven profesional tome el control de su narrativa digital? Convenzan a la sala de que su herramienta es la que todos deben adoptar."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-4">
+                <h2>⚡ Actividad 4: Ticket de Salida/Tweet de Aprendizaje ⏰ 5 minutos</h2>
+                <p>Destilar el aprendizaje en un principio personal sobre la gestión de la presencia digital.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 10. Ticket de Salida: Principio de Reputación.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Para concluir, vamos a forjar un principio personal. Redacten un tweet que define su nueva filosofía sobre la gestión de su presencia digital. <br>📣Ejemplo del maestro: Mi presencia digital no es una colección de perfiles, es un ecosistema estratégico. Cada plataforma es un instrumento, pero todos deben tocar la misma sinfonía. #CoherenciaEsPoder <br> Ahora ustedes.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 11. Puesta en común.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Compartan su principio con un compañero. Analicen cómo sus filosofías reflejan lo que aprendieron hoy: que las mejores estrategias no son accidentales, son diseñadas".</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Ticket de Salida/Tweet de Aprendizaje ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 12. Cierre de Misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Hoy dieron un salto fundamental. No solo aprendieron una táctica, construyeron la herramienta. Dejaron de ser estudiantes para convertirse en estrategas que diseñan los sistemas que otros usan. Ese es el siguiente nivel de liderazgo. Misión completada. ✅"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
